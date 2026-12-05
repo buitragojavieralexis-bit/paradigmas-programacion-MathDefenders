@@ -1,0 +1,501 @@
+.root {
+    -fx-background-color: #f4f7fb;
+    -fx-font-family: "Segoe UI", "Roboto", sans-serif;
+    -fx-text-fill: #1e293b;
+}
+
+/* ==================== ENCABEZADOS Y BANNERS ==================== */
+
+.banner-menu {
+    -fx-background-color: #124276;
+    -fx-background-radius: 14px;
+    -fx-padding: 24px 32px;
+}
+
+.titulo-banner {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.subtitulo-banner {
+    -fx-font-size: 15px;
+    -fx-text-fill: #d6e6f5;
+}
+
+.titulo-panel {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #124276;
+}
+
+.etiqueta-campo {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e293b;
+}
+
+.texto-secundario {
+    -fx-font-size: 12px;
+    -fx-text-fill: #64748b;
+}
+
+/* ==================== TARJETAS ==================== */
+
+.tarjeta-blanca {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 12px;
+    -fx-border-color: #b8cde0;
+    -fx-border-radius: 12px;
+    -fx-border-width: 1.5px;
+    -fx-padding: 20px;
+}
+
+.tarjeta-torre {
+    -fx-background-color: #edf5fc;
+    -fx-background-radius: 12px;
+    -fx-border-color: #b8cde0;
+    -fx-border-radius: 12px;
+    -fx-border-width: 1.5px;
+    -fx-padding: 18px;
+}
+
+.tarjeta-resumen {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 14px;
+    -fx-border-color: #124276;
+    -fx-border-radius: 14px;
+    -fx-border-width: 1.8px;
+}
+
+/* ==================== MENÚ: CAMPO Y RADIOBUTTONS ==================== */
+
+.campo-jugador {
+    -fx-background-color: #f8fbff;
+    -fx-text-fill: #1e293b;
+    -fx-prompt-text-fill: #94a3b8;
+    -fx-border-color: #6b9ac4;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-border-width: 1.5px;
+    -fx-padding: 10px 14px;
+    -fx-font-size: 14px;
+}
+
+.campo-jugador:focused {
+    -fx-border-color: #1084c4;
+    -fx-background-color: #ffffff;
+}
+
+.opcion-nivel {
+    -fx-background-color: #f7f9fc;
+    -fx-background-radius: 8px;
+    -fx-border-color: #d0dce8;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1.2px;
+    -fx-padding: 10px 14px;
+    -fx-font-size: 13.5px;
+    -fx-text-fill: #334155;
+    -fx-cursor: hand;
+}
+
+.opcion-nivel:hover {
+    -fx-background-color: #edf4fb;
+    -fx-border-color: #8ab4d8;
+}
+
+.opcion-nivel-seleccionada {
+    -fx-background-color: #e6f6ea;
+    -fx-background-radius: 8px;
+    -fx-border-color: #86c997;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1.5px;
+    -fx-padding: 10px 14px;
+    -fx-font-size: 13.5px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #166534;
+    -fx-cursor: hand;
+}
+
+.opcion-nivel-bloqueada {
+    -fx-background-color: #f1f5f9;
+    -fx-background-radius: 8px;
+    -fx-border-color: #dbe3ec;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1.2px;
+    -fx-padding: 10px 14px;
+    -fx-font-size: 13px;
+    -fx-text-fill: #94a3b8;
+    -fx-opacity: 0.8;
+}
+
+/* ==================== BOTONES ==================== */
+
+.boton-azul-claro {
+    -fx-background-color: #1084c4;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-border-color: #0b6394;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1.2px;
+    -fx-padding: 12px 22px;
+    -fx-cursor: hand;
+}
+
+.boton-azul-claro:hover {
+    -fx-background-color: #1697de;
+}
+
+.boton-azul-claro:disabled {
+    -fx-background-color: #94a3b8;
+    -fx-border-color: #94a3b8;
+    -fx-cursor: default;
+}
+
+.boton-azul-oscuro {
+    -fx-background-color: #0f3c68;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-border-color: #092644;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1.2px;
+    -fx-padding: 12px 22px;
+    -fx-cursor: hand;
+}
+
+.boton-azul-oscuro:hover {
+    -fx-background-color: #17528b;
+}
+
+.boton-azul-suave {
+    -fx-background-color: #e2edf7;
+    -fx-text-fill: #124276;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-border-color: #8ab4d8;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1.2px;
+    -fx-padding: 12px 22px;
+    -fx-cursor: hand;
+}
+
+.boton-azul-suave:hover {
+    -fx-background-color: #cfe2f3;
+}
+
+.boton-salir {
+    -fx-background-color: #fdecec;
+    -fx-text-fill: #b91c1c;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-border-color: #d97777;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1.2px;
+    -fx-padding: 12px 22px;
+    -fx-cursor: hand;
+}
+
+.boton-salir:hover {
+    -fx-background-color: #fbd5d5;
+}
+
+.boton-menu-compacto {
+    -fx-background-color: #eef4fa;
+    -fx-text-fill: #124276;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-border-color: #b8cde0;
+    -fx-border-radius: 8px;
+    -fx-padding: 5px 12px;
+    -fx-cursor: hand;
+}
+
+.boton-menu-compacto:hover {
+    -fx-background-color: #dce9f5;
+}
+
+/* ==================== HUD PARTIDA ==================== */
+
+.barra-hud {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10px;
+    -fx-border-color: #b8cde0;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1.5px;
+    -fx-padding: 12px 20px;
+}
+
+.hud-vidas {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #dc2626;
+}
+
+.hud-nivel {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #124276;
+}
+
+.hud-ronda {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e293b;
+}
+
+.hud-racha {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #d97706;
+}
+
+.hud-puntos {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #15803d;
+}
+
+/* ==================== TORRE Y AMENAZA ==================== */
+
+.barra-escudo-alta .bar {
+    -fx-background-color: #22c55e;
+}
+
+.barra-escudo-media .bar {
+    -fx-background-color: #eab308;
+}
+
+.barra-escudo-baja .bar {
+    -fx-background-color: #ef4444;
+}
+
+.progress-bar > .track {
+    -fx-background-color: #e2e8f0;
+    -fx-background-radius: 6px;
+    -fx-border-color: #94a3b8;
+    -fx-border-radius: 6px;
+}
+
+.progress-bar > .bar {
+    -fx-background-radius: 5px;
+    -fx-background-insets: 1px;
+}
+
+.texto-porcentaje-barra {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+
+.caja-amenaza {
+    -fx-background-color: #fff1f2;
+    -fx-background-radius: 10px;
+    -fx-border-color: #dc2626;
+    -fx-border-radius: 10px;
+    -fx-border-width: 2px;
+    -fx-padding: 12px 16px;
+}
+
+.titulo-amenaza {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #dc2626;
+}
+
+.expresion-amenaza {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e293b;
+}
+
+.pie-torre-neutro {
+    -fx-background-color: #d1dae6;
+    -fx-background-radius: 6px;
+    -fx-padding: 10px 14px;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #124276;
+}
+
+.pie-torre-acierto {
+    -fx-background-color: #dcfce7;
+    -fx-background-radius: 6px;
+    -fx-padding: 10px 14px;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #166534;
+}
+
+.pie-torre-error {
+    -fx-background-color: #fee2e2;
+    -fx-background-radius: 6px;
+    -fx-padding: 10px 14px;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #b91c1c;
+}
+
+/* ==================== PANEL DE RESOLUCIÓN ==================== */
+
+.panel-operacion {
+    -fx-background-color: #124276;
+    -fx-background-radius: 12px;
+    -fx-border-color: #0b6394;
+    -fx-border-radius: 12px;
+    -fx-border-width: 1.5px;
+    -fx-padding: 20px 24px;
+}
+
+.titulo-operacion {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #8ec5fc;
+}
+
+.expresion-grande {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.boton-opcion {
+    -fx-background-color: #f4f8fc;
+    -fx-text-fill: #124276;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-border-color: #124276;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1.8px;
+    -fx-padding: 16px 20px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-cursor: hand;
+}
+
+.boton-opcion:hover {
+    -fx-background-color: #e2effb;
+    -fx-border-color: #1084c4;
+}
+
+.boton-opcion-correcta {
+    -fx-background-color: #dcfce7;
+    -fx-text-fill: #15803d;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-border-color: #16a34a;
+    -fx-border-radius: 10px;
+    -fx-border-width: 2px;
+    -fx-padding: 16px 20px;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.boton-opcion-incorrecta {
+    -fx-background-color: #fee2e2;
+    -fx-text-fill: #b91c1c;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-border-color: #dc2626;
+    -fx-border-radius: 10px;
+    -fx-border-width: 2px;
+    -fx-padding: 16px 20px;
+    -fx-alignment: CENTER_LEFT;
+}
+
+/* ==================== RESUMEN DE PARTIDA ==================== */
+
+.encabezado-victoria {
+    -fx-background-color: #15803d;
+    -fx-background-radius: 12px 12px 0 0;
+    -fx-padding: 20px 28px;
+}
+
+.encabezado-derrota {
+    -fx-background-color: #b91c1c;
+    -fx-background-radius: 12px 12px 0 0;
+    -fx-padding: 20px 28px;
+}
+
+.fila-estadistica {
+    -fx-background-color: #f7f9fc;
+    -fx-background-radius: 8px;
+    -fx-border-color: #d7e2ec;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1.2px;
+    -fx-padding: 11px 18px;
+}
+
+.etiqueta-stat-nombre {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #334155;
+}
+
+.etiqueta-stat-valor {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #124276;
+}
+
+/* ==================== TABLA DE PUNTAJES ==================== */
+
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #b8cde0;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #124276;
+    -fx-background-radius: 9px 9px 0 0;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-size: 38px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.table-row-cell {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #1e293b;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f4f8fc;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #dbeafe;
+}
+
+.table-cell {
+    -fx-text-fill: #1e293b;
+    -fx-alignment: CENTER;
+    -fx-font-size: 13px;
+}
+
+.combo-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #8ab4d8;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #1e293b;
+}
