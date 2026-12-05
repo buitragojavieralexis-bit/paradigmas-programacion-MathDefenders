@@ -1,13 +1,15 @@
 package com.mathdefenders.vista;
 
+import java.text.NumberFormat;
+import java.util.Locale;
+import java.util.function.Consumer;
+
 import com.mathdefenders.modelo.EstadoPartida;
 import com.mathdefenders.modelo.NivelDificultad;
 import com.mathdefenders.modelo.Partida;
 import com.mathdefenders.modelo.ResumenPartida;
 import com.mathdefenders.modelo.Torre;
-import java.text.NumberFormat;
-import java.util.Locale;
-import java.util.function.Consumer;
+
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.scene.control.Button;
@@ -22,7 +24,7 @@ import javafx.scene.layout.VBox;
  * mockup oficial: tarjeta blanca centrada con encabezado verde (victoria) o
  * rojo (derrota), cinco filas de métricas clave y botones de continuación.
  *
- * @author Javier Buitrago Flórez
+ * @author Diego Bedoya Velásquez
  * @version 2.0
  */
 public class VistaResumen extends VBox {

@@ -1,13 +1,15 @@
 package com.mathdefenders.vista;
 
-import com.mathdefenders.modelo.GestorPuntajes;
-import com.mathdefenders.modelo.NivelDificultad;
-import com.mathdefenders.modelo.RegistroPuntaje;
 import java.text.NumberFormat;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
+
+import com.mathdefenders.modelo.GestorPuntajes;
+import com.mathdefenders.modelo.NivelDificultad;
+import com.mathdefenders.modelo.RegistroPuntaje;
+
 import javafx.beans.property.SimpleStringProperty;
 import javafx.collections.FXCollections;
 import javafx.geometry.Insets;
@@ -27,7 +29,7 @@ import javafx.scene.layout.VBox;
  * paleta clara y azul institucional de los mockups oficiales. Permite filtrar
  * por nivel y ordenar usando los comparadores de {@link RegistroPuntaje}.
  *
- * @author Javier Buitrago Flórez
+ * @author Diego Bedoya Velásquez
  * @version 2.0
  */
 public class VistaRanking extends VBox {

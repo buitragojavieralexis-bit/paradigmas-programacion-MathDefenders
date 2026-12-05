@@ -1,11 +1,13 @@
 package com.mathdefenders.vista;
 
+import java.util.function.IntConsumer;
+
 import com.mathdefenders.modelo.NivelDificultad;
 import com.mathdefenders.modelo.Partida;
 import com.mathdefenders.modelo.ResultadoRonda;
 import com.mathdefenders.modelo.RetoMatematico;
 import com.mathdefenders.modelo.Torre;
-import java.util.function.IntConsumer;
+
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.scene.control.Button;
@@ -30,7 +32,7 @@ import javafx.scene.shape.Rectangle;
  * puntos), panel izquierdo con la representación visual de la Torre Aliada y la
  * amenaza activa, y panel derecho de resolución con los cuatro botones de respuesta.
  *
- * @author Javier Buitrago Flórez
+ * @author Diego Bedoya Velásquez
  * @version 2.0
  */
 public class VistaPartida extends BorderPane {
